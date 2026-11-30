@@ -31,7 +31,7 @@ thiserror = "2"
 chrono = { version = "0.4", default-features = false, features = ["std", "clock"] }
 yansi = "1"
 unicode-width = "0.2"
-shikumi = { git = "https://github.com/pleme-io/shikumi", features = ["cli"] }
+shikumi = { version = "0.1", features = ["cli"] }
 # ishou-tokens — fleet design-system token source. Pulled at compile
 # time by `seki_core::config::ishou_theme` so the active prescribed
 # FleetTheme variant surfaces in the prompt without any runtime

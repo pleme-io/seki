@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "cargo_lock_sha256": "297c3406335bff25a2835c6af82abffd96f27ef6191b624bb39864b6a8a46e1c",
+  "cargo_lock_sha256": "ced74d25839b675ab7c82d869bef96c7fd2cde5f75a9110ba773a3bffd73afe7",
   "manifest_sha256": {
-    "Cargo.toml": "aa6c25e6422db001628fc9b760e0a44bf646436a31861f32493314d6702df544",
+    "Cargo.toml": "19f833ab1e8d8ed92590fec52acc1e31941a0c14216e1be09e73cd78349949b3",
     "seki-core/Cargo.toml": "63e4a54521c77601c94afe42e25f2d0e3ebe1733bd154b917e4f3dfbe31b8aa2",
     "seki-modules/Cargo.toml": "9dc382cb0f126b8729578624a246fdb5d7aabda90fa9c0630900c34730a890ac",
     "seki-shikumi/Cargo.toml": "864d90014a9c6a4fe0df219c035a333c84f410d4764b7c88cb3d3e83ebaf7604",
@@ -437,6 +437,11 @@
           "std"
         ]
       },
+      "dyn-clone-1.0.20": {
+        "runtime_dependencies": [],
+        "build_dependencies": [],
+        "features": []
+      },
       "equivalent-1.0.2": {
         "runtime_dependencies": [],
         "build_dependencies": [],
@@ -461,16 +466,6 @@
             "features": [],
             "uses_default_features": true,
             "optional": false,
-            "target": null,
-            "tree": "target"
-          },
-          {
-            "name": "serde_yaml",
-            "package_key": "serde_yaml-0.9.34+deprecated",
-            "kind": "normal",
-            "features": [],
-            "uses_default_features": true,
-            "optional": true,
             "target": null,
             "tree": "target"
           },
@@ -511,9 +506,7 @@
           "env",
           "parse-value",
           "pear",
-          "serde_yaml",
-          "toml",
-          "yaml"
+          "toml"
         ]
       },
       "find-msvc-tools-0.1.15": {
@@ -521,7 +514,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "gen-macros-0.1.30-6b490da46e0bfdc2465ba34d92fd2854d6c2779d": {
+      "gen-macros-0.1.59": {
         "runtime_dependencies": [
           {
             "name": "proc_macro2",
@@ -560,11 +553,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "gen-platform-0.1.30-6b490da46e0bfdc2465ba34d92fd2854d6c2779d": {
+      "gen-platform-0.1.59": {
         "runtime_dependencies": [
           {
             "name": "gen_macros",
-            "package_key": "gen-macros-0.1.30-6b490da46e0bfdc2465ba34d92fd2854d6c2779d",
+            "package_key": "gen-macros-0.1.59",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -574,7 +567,7 @@
           },
           {
             "name": "gen_types",
-            "package_key": "gen-types-0.1.30-6b490da46e0bfdc2465ba34d92fd2854d6c2779d",
+            "package_key": "gen-types-0.1.59",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -628,7 +621,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "gen-types-0.1.30-6b490da46e0bfdc2465ba34d92fd2854d6c2779d": {
+      "gen-types-0.1.59": {
         "runtime_dependencies": [
           {
             "name": "blake3",
@@ -1097,6 +1090,58 @@
           "proc-macro"
         ]
       },
+      "ref-cast-1.0.27": {
+        "runtime_dependencies": [
+          {
+            "name": "ref_cast_impl",
+            "package_key": "ref-cast-impl-1.0.27",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "host"
+          }
+        ],
+        "build_dependencies": [],
+        "features": []
+      },
+      "ref-cast-impl-1.0.27": {
+        "runtime_dependencies": [
+          {
+            "name": "proc_macro2",
+            "package_key": "proc-macro2-1.0.107",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "quote",
+            "package_key": "quote-1.0.47",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "syn",
+            "package_key": "syn-3.0.9",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          }
+        ],
+        "build_dependencies": [],
+        "features": []
+      },
       "rustversion-1.0.22": {
         "runtime_dependencies": [],
         "build_dependencies": [],
@@ -1109,6 +1154,117 @@
       },
       "same-file-1.0.6": {
         "runtime_dependencies": [],
+        "build_dependencies": [],
+        "features": []
+      },
+      "schemars-1.2.3": {
+        "runtime_dependencies": [
+          {
+            "name": "dyn_clone",
+            "package_key": "dyn-clone-1.0.20",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "ref_cast",
+            "package_key": "ref-cast-1.0.27",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "schemars_derive",
+            "package_key": "schemars_derive-1.2.3",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": true,
+            "target": null,
+            "tree": "host"
+          },
+          {
+            "name": "serde",
+            "package_key": "serde-1.0.229",
+            "kind": "normal",
+            "features": [
+              "alloc"
+            ],
+            "uses_default_features": false,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "serde_json",
+            "package_key": "serde_json-1.0.149",
+            "kind": "normal",
+            "features": [
+              "alloc"
+            ],
+            "uses_default_features": false,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          }
+        ],
+        "build_dependencies": [],
+        "features": [
+          "default",
+          "derive",
+          "schemars_derive",
+          "std"
+        ]
+      },
+      "schemars_derive-1.2.3": {
+        "runtime_dependencies": [
+          {
+            "name": "proc_macro2",
+            "package_key": "proc-macro2-1.0.107",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "quote",
+            "package_key": "quote-1.0.47",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "serde_derive_internals",
+            "package_key": "serde_derive_internals-0.30.0",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "syn",
+            "package_key": "syn-3.0.9",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          }
+        ],
         "build_dependencies": [],
         "features": []
       },
@@ -1200,7 +1356,7 @@
           },
           {
             "name": "shikumi",
-            "package_key": "shikumi-0.1.452-56adc8828ccb5f4f66258ca66ba402b92ae01dbb",
+            "package_key": "shikumi-0.1.1086",
             "kind": "normal",
             "features": [
               "cli"
@@ -1406,7 +1562,7 @@
           },
           {
             "name": "shikumi",
-            "package_key": "shikumi-0.1.452-56adc8828ccb5f4f66258ca66ba402b92ae01dbb",
+            "package_key": "shikumi-0.1.1086",
             "kind": "normal",
             "features": [
               "cli"
@@ -1447,6 +1603,7 @@
         ],
         "build_dependencies": [],
         "features": [
+          "alloc",
           "default",
           "derive",
           "serde_derive",
@@ -1457,6 +1614,7 @@
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
+          "alloc",
           "result",
           "std"
         ]
@@ -1509,6 +1667,47 @@
           "default"
         ]
       },
+      "serde_derive_internals-0.30.0": {
+        "runtime_dependencies": [
+          {
+            "name": "proc_macro2",
+            "package_key": "proc-macro2-1.0.107",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": false,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "quote",
+            "package_key": "quote-1.0.47",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": false,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "syn",
+            "package_key": "syn-3.0.9",
+            "kind": "normal",
+            "features": [
+              "clone-impls",
+              "derive",
+              "parsing",
+              "printing"
+            ],
+            "uses_default_features": false,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          }
+        ],
+        "build_dependencies": [],
+        "features": []
+      },
       "serde_json-1.0.149": {
         "runtime_dependencies": [
           {
@@ -1554,9 +1753,66 @@
         ],
         "build_dependencies": [],
         "features": [
+          "alloc",
           "default",
           "std"
         ]
+      },
+      "serde_norway-0.9.42": {
+        "runtime_dependencies": [
+          {
+            "name": "indexmap",
+            "package_key": "indexmap-2.14.0",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "itoa",
+            "package_key": "itoa-1.0.18",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "ryu",
+            "package_key": "ryu-1.0.23",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "serde",
+            "package_key": "serde-1.0.229",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "unsafe_libyaml_norway",
+            "package_key": "unsafe-libyaml-norway-0.2.15",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          }
+        ],
+        "build_dependencies": [],
+        "features": []
       },
       "serde_spanned-0.6.9": {
         "runtime_dependencies": [
@@ -1632,7 +1888,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "shikumi-0.1.452-56adc8828ccb5f4f66258ca66ba402b92ae01dbb": {
+      "shikumi-0.1.1086": {
         "runtime_dependencies": [
           {
             "name": "arc_swap",
@@ -1672,8 +1928,7 @@
             "kind": "normal",
             "features": [
               "env",
-              "toml",
-              "yaml"
+              "toml"
             ],
             "uses_default_features": true,
             "optional": false,
@@ -1682,7 +1937,7 @@
           },
           {
             "name": "gen_platform",
-            "package_key": "gen-platform-0.1.30-6b490da46e0bfdc2465ba34d92fd2854d6c2779d",
+            "package_key": "gen-platform-0.1.59",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1692,7 +1947,7 @@
           },
           {
             "name": "gen_types",
-            "package_key": "gen-types-0.1.30-6b490da46e0bfdc2465ba34d92fd2854d6c2779d",
+            "package_key": "gen-types-0.1.59",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1723,6 +1978,16 @@
             "tree": "target"
           },
           {
+            "name": "schemars",
+            "package_key": "schemars-1.2.3",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
             "name": "serde",
             "package_key": "serde-1.0.229",
             "kind": "normal",
@@ -1745,8 +2010,8 @@
             "tree": "target"
           },
           {
-            "name": "serde_yaml",
-            "package_key": "serde_yaml-0.9.34+deprecated",
+            "name": "serde_norway",
+            "package_key": "serde_norway-0.9.42",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1877,6 +2142,7 @@
         "build_dependencies": [],
         "features": [
           "clone-impls",
+          "default",
           "derive",
           "parsing",
           "printing",
@@ -2232,6 +2498,11 @@
         ]
       },
       "unsafe-libyaml-0.2.11": {
+        "runtime_dependencies": [],
+        "build_dependencies": [],
+        "features": []
+      },
+      "unsafe-libyaml-norway-0.2.15": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -3720,6 +3991,9 @@
     "cpufeatures-0.3.0": {
       "edition": "2024"
     },
+    "dyn-clone-1.0.20": {
+      "edition": "2018"
+    },
     "equivalent-1.0.2": {
       "edition": "2015"
     },
@@ -3733,14 +4007,14 @@
     "fsevent-sys-4.1.0": {
       "edition": "2018"
     },
-    "gen-macros-0.1.30-6b490da46e0bfdc2465ba34d92fd2854d6c2779d": {
+    "gen-macros-0.1.59": {
       "edition": "2024",
       "proc_macro": true
     },
-    "gen-platform-0.1.30-6b490da46e0bfdc2465ba34d92fd2854d6c2779d": {
+    "gen-platform-0.1.59": {
       "edition": "2024"
     },
-    "gen-types-0.1.30-6b490da46e0bfdc2465ba34d92fd2854d6c2779d": {
+    "gen-types-0.1.59": {
       "edition": "2024"
     },
     "hashbrown-0.17.1": {
@@ -3827,6 +4101,14 @@
       "edition": "2021",
       "build_script": "build.rs"
     },
+    "ref-cast-1.0.27": {
+      "edition": "2021",
+      "build_script": "build.rs"
+    },
+    "ref-cast-impl-1.0.27": {
+      "edition": "2021",
+      "proc_macro": true
+    },
     "rustversion-1.0.22": {
       "edition": "2018",
       "proc_macro": true,
@@ -3837,6 +4119,13 @@
     },
     "same-file-1.0.6": {
       "edition": "2018"
+    },
+    "schemars-1.2.3": {
+      "edition": "2021"
+    },
+    "schemars_derive-1.2.3": {
+      "edition": "2021",
+      "proc_macro": true
     },
     "seki-0.1.21": {
       "edition": "2024",
@@ -3880,9 +4169,19 @@
       "edition": "2021",
       "proc_macro": true
     },
+    "serde_derive_internals-0.30.0": {
+      "edition": "2021",
+      "lib_target": {
+        "name": "serde_derive_internals",
+        "path": "lib.rs"
+      }
+    },
     "serde_json-1.0.149": {
       "edition": "2021",
       "build_script": "build.rs"
+    },
+    "serde_norway-0.9.42": {
+      "edition": "2021"
     },
     "serde_spanned-0.6.9": {
       "edition": "2021"
@@ -3890,7 +4189,7 @@
     "serde_yaml-0.9.34+deprecated": {
       "edition": "2021"
     },
-    "shikumi-0.1.452-56adc8828ccb5f4f66258ca66ba402b92ae01dbb": {
+    "shikumi-0.1.1086": {
       "edition": "2024"
     },
     "shlex-2.0.1": {
@@ -3958,6 +4257,19 @@
         }
       ]
     },
+    "unsafe-libyaml-norway-0.2.15": {
+      "edition": "2021",
+      "binaries": [
+        {
+          "name": "run-emitter-test-suite",
+          "path": "src/bin/run-emitter-test-suite.rs"
+        },
+        {
+          "name": "run-parser-test-suite",
+          "path": "src/bin/run-parser-test-suite.rs"
+        }
+      ]
+    },
     "utf8parse-0.2.2": {
       "edition": "2018"
     },
@@ -3978,11 +4290,6 @@
       "build_script": "build.rs"
     }
   },
-  "git_nar_sha256": {
-    "gen-macros-0.1.30-6b490da46e0bfdc2465ba34d92fd2854d6c2779d": "sha256-9WZObQ5queOI8UaFOBAieYIUUEVYhxvVtulNa+APCTQ=",
-    "gen-platform-0.1.30-6b490da46e0bfdc2465ba34d92fd2854d6c2779d": "sha256-9WZObQ5queOI8UaFOBAieYIUUEVYhxvVtulNa+APCTQ=",
-    "gen-types-0.1.30-6b490da46e0bfdc2465ba34d92fd2854d6c2779d": "sha256-9WZObQ5queOI8UaFOBAieYIUUEVYhxvVtulNa+APCTQ=",
-    "shikumi-0.1.452-56adc8828ccb5f4f66258ca66ba402b92ae01dbb": "sha256-SaqMDamyz34cOstgYT1Iy4+ZbsnGgKXvRHF25DfcRqM="
-  },
+  "git_nar_sha256": {},
   "flake_metadata": {}
 }
