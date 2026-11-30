@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "cargo_lock_sha256": "ced74d25839b675ab7c82d869bef96c7fd2cde5f75a9110ba773a3bffd73afe7",
+  "cargo_lock_sha256": "ae729b538784d978f83d245b9efa3eca40d5bef9aef92297d334acb7402df5a2",
   "manifest_sha256": {
-    "Cargo.toml": "19f833ab1e8d8ed92590fec52acc1e31941a0c14216e1be09e73cd78349949b3",
+    "Cargo.toml": "f76135a6035b9201d50865345e8d1142ac5f4f0739eed2abb8aab84bd7935140",
     "seki-core/Cargo.toml": "63e4a54521c77601c94afe42e25f2d0e3ebe1733bd154b917e4f3dfbe31b8aa2",
     "seki-modules/Cargo.toml": "9dc382cb0f126b8729578624a246fdb5d7aabda90fa9c0630900c34730a890ac",
     "seki-shikumi/Cargo.toml": "864d90014a9c6a4fe0df219c035a333c84f410d4764b7c88cb3d3e83ebaf7604",
@@ -1268,7 +1268,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "seki-0.1.21": {
+      "seki-0.1.22": {
         "runtime_dependencies": [
           {
             "name": "anyhow",
@@ -1304,7 +1304,7 @@
           },
           {
             "name": "seki_core",
-            "package_key": "seki-core-0.1.21",
+            "package_key": "seki-core-0.1.22",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1314,7 +1314,7 @@
           },
           {
             "name": "seki_modules",
-            "package_key": "seki-modules-0.1.21",
+            "package_key": "seki-modules-0.1.22",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1324,7 +1324,7 @@
           },
           {
             "name": "seki_shikumi",
-            "package_key": "seki-shikumi-0.1.21",
+            "package_key": "seki-shikumi-0.1.22",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1370,7 +1370,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "seki-core-0.1.21": {
+      "seki-core-0.1.22": {
         "runtime_dependencies": [
           {
             "name": "ishou_tokens",
@@ -1448,7 +1448,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "seki-modules-0.1.21": {
+      "seki-modules-0.1.22": {
         "runtime_dependencies": [
           {
             "name": "ishou_tokens",
@@ -1462,7 +1462,7 @@
           },
           {
             "name": "seki_core",
-            "package_key": "seki-core-0.1.21",
+            "package_key": "seki-core-0.1.22",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1516,7 +1516,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "seki-shikumi-0.1.21": {
+      "seki-shikumi-0.1.22": {
         "runtime_dependencies": [
           {
             "name": "ishou_tokens",
@@ -1530,7 +1530,7 @@
           },
           {
             "name": "seki_core",
-            "package_key": "seki-core-0.1.21",
+            "package_key": "seki-core-0.1.22",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -4127,7 +4127,7 @@
       "edition": "2021",
       "proc_macro": true
     },
-    "seki-0.1.21": {
+    "seki-0.1.22": {
       "edition": "2024",
       "binaries": [
         {
@@ -4136,21 +4136,21 @@
         }
       ]
     },
-    "seki-core-0.1.21": {
+    "seki-core-0.1.22": {
       "edition": "2024",
       "lib_target": {
         "name": "seki_core",
         "path": "src/lib.rs"
       }
     },
-    "seki-modules-0.1.21": {
+    "seki-modules-0.1.22": {
       "edition": "2024",
       "lib_target": {
         "name": "seki_modules",
         "path": "src/lib.rs"
       }
     },
-    "seki-shikumi-0.1.21": {
+    "seki-shikumi-0.1.22": {
       "edition": "2024",
       "lib_target": {
         "name": "seki_shikumi",
